@@ -1,0 +1,33 @@
+[[main]]
+none = "none"
+
+[[main]]
+name = "About me"
+#pre = "pencil"
+pageRef = "aboutme"
+weight = 10_000
+
+[[main]]
+name = "Home"
+pageRef = "/"
+weight = 9_999
+
+[[main]]
+name = "Posts"
+pageRef = "posts"
+weight = 9_999
+
+[[main]]
+identifier = "github"
+pre = "github"
+url = "https://github.com/caiquetgr"
+weight = 12_000
+
+[[main]]
+identifier = "linkedin"
+pre = "linkedin"
+url = "https://www.linkedin.com/in/caiqueborges-dev/"
+weight = 12_000
+
+[[footer]]
+none = "none"
